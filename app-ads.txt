@@ -1,0 +1,14 @@
+# app-ads.txt — Angel Guard (mj.com.angelguard)
+# IAB Tech Lab app-ads.txt v1.0 (an extension of the ads.txt spec)
+#
+# Must be served as text/plain from the ROOT of the developer website listed on
+# the store entry:  https://mayurraval.github.io/app-ads.txt
+# Crawlers reduce the listing's developer URL to its domain — a file in a
+# subdirectory is never read.
+#
+# Format: <ad system domain>, <publisher id>, <DIRECT|RESELLER>, <cert authority id>
+#   DIRECT           = the account is held directly with that ad system
+#   f08c47fec0942fa0 = Google's TAG certification authority id
+#
+# If ad mediation is added later, each network needs its own line here.
+google.com, pub-7585819492851473, DIRECT, f08c47fec0942fa0
