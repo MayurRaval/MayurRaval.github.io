@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+  Landing page for friend-challenge links: https://rozkhel.com/c/HI-7KQ2MX
+
+  WhatsApp only turns http(s) into tappable links, so that is what gets
+  shared. On Android with the app installed and assetlinks.json served, the
+  link opens the app directly and this page is never seen. Otherwise it tries
+  the app's own scheme, and falls back to the Play Store with the code on
+  screen so it can be typed into the app after installing.
+
+  Serve every /c/* path with this one file (a rewrite rule on the host).
+-->
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>रोज़खेल — दोस्त का शब्द</title>
+  <meta property="og:title" content="🧩 मेरा शब्द बूझो! — रोज़खेल">
+  <meta property="og:description" content="छह मौकों में दोस्त का शब्द बूझिए.">
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #F7F4EF;
+           color: #16141C; display: grid; place-items: center; min-height: 100vh; }
+    main { text-align: center; padding: 24px; max-width: 360px; }
+    .code { font-size: 32px; font-weight: 800; letter-spacing: 3px; margin: 16px 0; }
+    a.btn { display: block; background: #F08A34; color: #fff; padding: 16px;
+            border-radius: 999px; text-decoration: none; font-weight: 700; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div style="font-size:48px">🧩</div>
+    <h1>दोस्त का शब्द</h1>
+    <p>रोज़खेल में खोलिए — या ऐप में यह कोड डालिए:</p>
+    <div class="code" id="code"></div>
+    <a class="btn" id="open">ऐप में खोलें</a>
+    <a class="btn" style="background:#16141C"
+       href="https://play.google.com/store/apps/details?id=com.rozkhel.app">ऐप डाउनलोड करें</a>
+  </main>
+  <script>
+    var code = location.pathname.split('/').filter(Boolean).pop() || '';
+    code = code.replace(/[^A-Za-z0-9-]/g, '').toUpperCase();
+    document.getElementById('code').textContent = code;
+    // Keep the creator's clue (?c=…) on the hop into the app.
+    var app = 'rozkhel://open/c/' + encodeURIComponent(code) + location.search;
+    document.getElementById('open').href = app;
+    if (code) location.href = app;
+  </script>
+</body>
+</html>

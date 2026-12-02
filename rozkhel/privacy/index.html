@@ -1,0 +1,181 @@
+<!doctype html>
+<!--
+  RozKhel privacy policy — https://rozkhel.com/privacy
+
+  Written from what the app actually does (decision #49), in force from
+  2 December 2026. Still advisable: have someone qualified read it against the
+  DPDP Act 2023 and its rules, and keep it matching the Play Console Data
+  safety form and target age whenever the app changes.
+  Section "Deleting your account" (#delete-account) is the URL to give Play
+  as the account-deletion link. Hindi and Gujarati versions are advisable:
+  the DPDP Act lets a player ask for the notice in their own language.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RozKhel privacy policy</title>
+  <meta name="description" content="What the RozKhel word game collects, why, who it is shared with, and how to delete it.">
+  <style>
+    :root { --bg: #FBF8F4; --ink: #15121D; --soft: #4A4554; --line: #ECE7E0;
+            --accent: #D9580F; --card: #FFFFFF; --mark: #FFF1B8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #16141C; --ink: #F3EFE8; --soft: #B9B2C4; --line: #2E2A38;
+              --accent: #FF9548; --card: #1D1A27; --mark: #4A3F12; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+           background: var(--bg); color: var(--ink); line-height: 1.6; font-size: 16px; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+    h3 { font-size: 16px; margin: 20px 0 4px; }
+    p, li { color: var(--soft); }
+    strong { color: var(--ink); }
+    a { color: var(--accent); }
+    .meta { color: var(--soft); margin: 0 0 24px; }
+    .draft { background: var(--mark); color: var(--ink); border-radius: 12px; padding: 12px 16px;
+             margin-bottom: 24px; font-weight: 600; }
+    .fill { background: var(--mark); color: var(--ink); padding: 0 4px; border-radius: 4px; }
+    .table { width: 100%; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 520px; background: var(--card);
+            border-radius: 12px; overflow: hidden; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line);
+             font-size: 15px; }
+    th { color: var(--ink); }
+    td { color: var(--soft); }
+    /* On a phone each service becomes a small card instead of a wide row. */
+    @media (max-width: 560px) {
+      table { min-width: 0; }
+      table, tbody, tr, td { display: block; }
+      tr:first-child { display: none; }
+      tr { padding: 12px; border-bottom: 1px solid var(--line); }
+      td { border: 0; padding: 2px 0; }
+      td:first-child { color: var(--ink); font-weight: 700; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy policy</h1>
+  <p class="meta">RozKhel (रोज़खेल / રોજખેલ) · Effective 2 December 2026</p>
+
+  <p>RozKhel is a daily word and number puzzle game for Android, published by
+  the RozKhel team ("we"). This policy
+  explains what the app collects, why, who else receives it, how long it is kept,
+  and how you can delete it. We wrote it to match what the app actually does.</p>
+
+  <p><strong>The short version:</strong> you never give us your name, phone
+  number or email to play. Your puzzles, progress and settings live on your
+  phone. If the app is connected to our server, it keeps an anonymous account
+  so your coins, streak and scores survive a new phone. The app shows ads and
+  measures usage through Google, described below. You can delete
+  everything from inside the app.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Your guesses and puzzle progress, the words you have collected, your
+  settings (language, sound, reminders, digit style) and the puzzles downloaded
+  for the next two weeks. This is stored only on your device and is erased when
+  you delete your account in the app or uninstall it.</p>
+
+  <h2>What our server keeps</h2>
+  <p>On first launch the app creates an <strong>anonymous account</strong>: a
+  random identifier with no name, email or phone number attached. Linked to it
+  we store:</p>
+  <ul>
+    <li><strong>Display name</strong>, only if you choose one. It may be shown to
+      other players on leaderboards.</li>
+    <li><strong>Language preference.</strong></li>
+    <li><strong>Coins and streak</strong>, so they survive a
+      reinstall or a new phone. Your streak may be shown on leaderboards.</li>
+    <li><strong>Daily-word results</strong>: which puzzle, score, number of
+      guesses, time taken and hints used. Scores are shown to other players on
+      leaderboards, and help us spot cheating.</li>
+  </ul>
+  <p>The server is hosted by Supabase. Data travels over encrypted connections
+  (HTTPS). Apart from what leaderboards show — display name, scores and
+  streak — the database lets each player read and change only their own
+  data.</p>
+
+  <h2>Who else receives data</h2>
+  <div class="table">
+  <table>
+    <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+    <tr><td>Google Firebase Analytics</td><td>How the app is used (for example, which puzzles are opened and finished), app instance identifier, device model, Android version, approximate location derived from your IP address, and the advertising ID</td><td>To understand which parts of the game people play, and to improve it.</td></tr>
+    <tr><td>Google Firebase Crashlytics</td><td>Crash reports: what the app was doing, device model and state, an installation identifier</td><td>To find and fix crashes.</td></tr>
+    <tr><td>Google Firebase Remote Config</td><td>An installation identifier</td><td>To change settings such as hint prices without an app update.</td></tr>
+    <tr><td>Google AdMob and its ad partners</td><td>Advertising ID, IP address, device and network information, and how you interact with ads</td><td>To show ads, including rewarded ads you choose to watch for coins, and to measure them. Ads may be personalised; see "Your choices" below.</td></tr>
+    <tr><td>Google Fonts</td><td>Your IP address and device information when the app first downloads its fonts</td><td>To display text in the app's typefaces.</td></tr>
+  </table>
+  </div>
+  <p>Each of these companies handles data under its own privacy policy:
+  <a href="https://policies.google.com/privacy">Google</a>,
+  <a href="https://supabase.com/privacy">Supabase</a>.
+  We do not sell your personal data.</p>
+
+  <h3>Things that do not leave your phone</h3>
+  <p>Pronunciation (🔊) uses your phone's own text-to-speech engine. Daily
+  reminders are scheduled on your phone; we do not run a notification server.
+  Sharing a result only sends the text you choose to share, to the app you
+  choose.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Personalised ads:</strong> reset or delete your advertising ID in
+      your phone's Settings → Privacy → Ads. Ads still appear, but are no longer
+      tied to that ID. In the European Economic Area, the UK and Switzerland the
+      app first asks for your consent through Google's consent form.</li>
+    <li><strong>Notifications:</strong> turn reminders off in the app, or in your
+      phone's settings.</li>
+    <li><strong>Display name:</strong> change or clear it in the app's Profile
+      tab at any time.</li>
+    <li><strong>Offline play:</strong> the game is fully playable without an
+      internet connection. Nothing is sent while you are offline.</li>
+  </ul>
+
+  <h2 id="delete-account">Deleting your account</h2>
+  <p><strong>In the app:</strong> open the Profile tab, tap
+  <strong>Delete account</strong>, and confirm. This permanently deletes your
+  account and everything linked to it on our server — display name, coins,
+  streak and scores — and then everything the app stored on
+  your phone. You need an internet connection; if the server cannot be
+  reached, nothing is deleted and the app tells you so.</p>
+  <p><strong>Uninstalling the app does not delete your server account.</strong>
+  Delete it in the app first. If you have already uninstalled, email
+  <a href="mailto:mayurjraval@gmail.com">mayurjraval@gmail.com</a> with the display name you used
+  (if any) and roughly when you played. Because accounts are anonymous we may
+  not be able to find one without a display name; if we find it, we delete it
+  within 30 days and confirm by email.</p>
+  <p>Analytics and crash data held by Google are deleted on Google's retention
+  schedule. Copies in our routine database backups are overwritten as those
+  backups expire.</p>
+
+  <h2>How long we keep data</h2>
+  <p>Account data is kept for as long as your account exists and is deleted
+  when you delete it. Analytics and crash data
+  follow the retention settings of Google Firebase.</p>
+
+  <h2>Children</h2>
+  <p>RozKhel is not directed at children under 13, and we do not knowingly
+  collect personal data from them. If you believe a child under 13 has used the
+  app, contact us and we will delete the account.</p>
+
+  <h2>Your rights</h2>
+  <p>Under India's Digital Personal Data Protection Act, 2023 and similar laws
+  you can ask what personal data we hold about you, ask us to correct or delete
+  it, and nominate someone to exercise these rights for you. Most of this you can
+  do directly in the app; for anything else, contact us below. If you are not
+  satisfied with our answer, you can complain to the Data Protection Board of
+  India.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, requests and complaints about privacy:<br>
+  RozKhel team, <a href="mailto:mayurjraval@gmail.com">mayurjraval@gmail.com</a></p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change what the app collects, we will update this page and its
+  effective date before the change reaches the app.</p>
+</main>
+</body>
+</html>
