@@ -1,6 +1,9 @@
 <!doctype html>
 <!--
-  Landing page for friend-challenge links: https://rozkhel.com/c/HI-7KQ2MX
+  Landing page for friend-challenge links:
+    https://mayurraval.github.io/rozkhel/c/?code=HI-7KQ2MX&c=<clue>
+  (the path form https://rozkhel.com/c/HI-7KQ2MX also works, once that domain
+  is hosted with a rewrite rule).
 
   WhatsApp only turns http(s) into tappable links, so that is what gets
   shared. On Android with the app installed and assetlinks.json served, the
@@ -8,7 +11,7 @@
   the app's own scheme, and falls back to the Play Store with the code on
   screen so it can be typed into the app after installing.
 
-  Serve every /c/* path with this one file (a rewrite rule on the host).
+  Static hosts such as GitHub Pages need no rewrite: the code is in ?code=.
 -->
 <html lang="hi">
 <head>
@@ -37,11 +40,13 @@
        href="https://play.google.com/store/apps/details?id=com.rozkhel.app">ऐप डाउनलोड करें</a>
   </main>
   <script>
-    var code = location.pathname.split('/').filter(Boolean).pop() || '';
+    var params = new URLSearchParams(location.search);
+    var code = params.get('code') || location.pathname.split('/').filter(Boolean).pop() || '';
     code = code.replace(/[^A-Za-z0-9-]/g, '').toUpperCase();
     document.getElementById('code').textContent = code;
-    // Keep the creator's clue (?c=…) on the hop into the app.
-    var app = 'rozkhel://open/c/' + encodeURIComponent(code) + location.search;
+    // Keep the creator's clue (c=…) on the hop into the app.
+    var clue = params.get('c');
+    var app = 'rozkhel://open/c/' + encodeURIComponent(code) + (clue ? '?c=' + encodeURIComponent(clue) : '');
     document.getElementById('open').href = app;
     if (code) location.href = app;
   </script>
